@@ -1,7 +1,7 @@
-<h1 align="left">Hi, Ian here.</h1>
+<h1 align="left">Hi, Ian Paleta Starling here.</h1>
 
 <p align="left">
-	Computer Science undergraduate at UFMG (Federal University of Minas Gerais).
+	Computer Science undergraduate at Universidade Federal de Minas Gerais (UFMG).
 </p>
 
 <p align="left">
@@ -83,3 +83,11 @@
 	<img src="https://github-readme-stats.vercel.app/api/top-langs?username=pl1an&show_icons=true&locale=en&layout=compact" alt="pl1an top languages" height="130" />
 	<img src="https://github-readme-streak-stats.herokuapp.com/?user=pl1an" alt="pl1an streak stats" height="130" />
 </p>
+
+<h3 align="left">Contact</h3>
+<p align="left">
+	Feel free to contact me through e-mail or Linkedin!
+</p>
+Email: <a href="mailto:paletaian@ufmg.br">paletaian@ufmg.br</a>
+
+Linkedin: <a href="https://www.linkedin.com/in/ian-paleta-starling-0a65b52b3">https://www.linkedin.com/in/ian-paleta-starling-0a65b52b3</a>
